@@ -1,0 +1,14 @@
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+
+# Ignore logs
+*.log
+
+# Ignore environment variables (sensitive info)
+.env
+
+# Ignore node modules (if using JS)
+node_modules/
+
+*.log
