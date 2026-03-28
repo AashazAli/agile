@@ -6,3 +6,5 @@ def fibonacci_series(n):
         a, b = b, a + b
         count += 1
 fibonacci_series(10)
+print("Hello")
+print("Hi")
