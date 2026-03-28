@@ -7,3 +7,4 @@ def fibonacci_series(n):
         count += 1
 fibonacci_series(10)
 print("Hello")
+print("Hi")
